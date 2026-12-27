@@ -565,7 +565,7 @@ Based on the challenges discussed in the paper, potential research topics includ
 - Improving client selection and scheduling.
 - Enhancing privacy protection in collaborative learning.
 
-# Communication-Efficient Learning of Deep Networks from Decentralized Data
+# 1.Communication-Efficient Learning of Deep Networks from Decentralized Data
 
 **Authors:** H. Brendan McMahan, Eider Moore, Daniel Ramage, Seth Hampson, Blaise Agüera y Arcas  
 **Organization:** Google  
