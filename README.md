@@ -1,8 +1,6 @@
 # Federated_learning
 # 1. A Beginner Guide To Federated Learning
 
-# A Beginner's Guide to Federated Learning
-
 ## Paper Review and Detailed Study Notes
 
 **Paper Title:** A Beginner's Guide to Federated Learning  
