@@ -1,5 +1,4 @@
 # Federated_learning
-<u>Federated Learning</u>
 # 1. A Beginner Guide To Federated Learning
 
 ## Paper Review and Detailed Study Notes
