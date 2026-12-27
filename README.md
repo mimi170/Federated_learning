@@ -565,21 +565,4 @@ Based on the challenges discussed in the paper, potential research topics includ
 - Improving client selection and scheduling.
 - Enhancing privacy protection in collaborative learning.
 
----
-
-## 11. Conclusion
-
-Federated Learning is a promising decentralized machine learning approach that addresses important limitations of traditional centralized machine learning, particularly data privacy, communication costs, and scalability.
-
-This paper introduces three major types of Federated Learning: Horizontal FL, Vertical FL, and Federated Transfer Learning.
-
-It also explains the Federated Averaging (FedAvg) algorithm, which combines model updates from multiple clients to improve a shared global model.
-
-The paper highlights eight practical application areas, including healthcare, finance, agriculture, autonomous vehicles, and industrial automation.
-
-Finally, it identifies five important research directions: optimization, communication, data quality, incentive mechanisms, and computational heterogeneity.
-
-Addressing these challenges is essential for improving the efficiency, reliability, and practical adoption of Federated Learning.
-
----
 
